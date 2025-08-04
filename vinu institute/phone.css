@@ -1,0 +1,103 @@
+/* ========== Responsive Styles ========== */
+
+/* Tablets (width <= 992px) */
+@media (max-width: 992px) {
+
+  #navbar {
+    flex-direction: column;
+  }
+
+  #navbar ul li a{
+    font-size: 1rem;
+    padding: 0px 7px;
+    padding-bottom: 8px;
+    margin: 5px 0;
+  }
+
+  #home {
+    padding: 3px 50px;
+    height: auto;
+  }
+
+  #about-us {
+    padding: 3px 50px;
+    height: auto;
+  }
+
+  #services {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #services .box {
+    width: 90%;
+    margin: 10px 0;
+  }
+
+  #contact-box form {
+    width: 80%;
+  }
+}
+
+/* Phones (width <= 768px) */
+@media (max-width: 768px) {
+
+  #navbar {
+    flex-direction: column;
+    
+    /* padding: 10px;
+    align-items: center; */
+  }
+
+  /* #navbar ul {
+    flex-direction: column;
+    align-items: center; */
+  }
+
+  #navbar ul li a {
+    font-size: 1rem;
+    padding: 0px 7px;
+    padding-bottom: 8px;
+
+  }
+
+  #logo img {
+    height: 30px;
+  }
+
+  #home h1,
+  .h-primary,
+  .h-secondary {
+    font-size: 1.8rem;
+  }
+
+  #home p,
+  #about-us p {
+    font-size: 1.2rem;
+    
+  }
+
+  #home,
+  #about-us {
+    padding: 10px;
+    height: auto;
+  }
+
+  #services .box img {
+    height: 120px;
+  }
+
+  .btn {
+    font-size: 1.2rem;
+    padding: 5px 15px;
+  }
+
+
+  #contact-box form {
+    width: 80%;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+}

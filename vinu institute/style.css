@@ -1,0 +1,207 @@
+/* CSS RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CSS VARIABLES */
+:root {
+  --navbar-height: 59px;
+}
+
+/* NAVBAR */
+#navbar {
+  display: flex;
+  align-items: center;
+  top: 0px;
+  position: sticky;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+#navbar::before {
+  content: "";
+  background-color: black;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+  opacity: 0.7;
+}
+
+/* LOGO */
+#logo {
+  margin: 10px 34px;
+}
+#logo img {
+  margin: 2px 4px;
+  height: 50px;
+}
+
+/* NAV ITEMS */
+#navbar ul {
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Baloo Bhai', cursive;
+  color: white;
+}
+#navbar ul li {
+  list-style: none;
+  font-size: 1.3rem;
+}
+#navbar ul li a {
+  color: white;
+  display: block;
+  padding: 3px 22px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+#navbar ul li a:hover {
+  color: black;
+  background-color: white;
+}
+
+/* HOME SECTION */
+#home {
+  display: flex;
+  flex-direction: column;
+  padding: 3px 200px;
+  height: 550px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  text-align: center;
+}
+#home::before {
+ content: "";
+  background: url('bg.5.jpg') no-repeat center center/cover;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  opacity: 0.89;
+  
+}
+#home h1 {
+  color: white;
+  font-size: 2.8rem;
+}
+#home p {
+  color: white;
+  font-size: 1.5rem;
+}
+
+/* UTILITY CLASSES */
+.h-primary {
+  text-align: center;
+  font-size: 2.8rem;
+  padding: 12px;}
+
+  .h-secondary {
+    text-align: center;
+  font-size: 2.8rem;
+  padding: 12px;
+}
+.btn {
+  padding: 6px 20px;
+  border: 2px solid white;
+  background-color: brown;
+  color: white;
+  font-size: 1.5rem;
+  margin: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* service section */
+
+#services
+{
+  margin: 34px;
+  display: flex;
+}
+#services .box {
+  text-align: center;
+  border: 2px solid brown;
+  padding: 45px;
+  margin :4px 8px ;
+  border-radius: 28px;
+  background-color: #f2f2f2;
+}
+#services .box img {
+  height: 160px;
+  margin:auto;
+  display: block;
+}
+/* about us  */
+#about-us p {
+  color: white;
+  font-size: 1.5rem;
+}
+#about-us {
+  content: "";
+  background: url('bg.3.jpg') no-repeat center center/cover;
+  position: absolute;
+  height: 100 px;
+  width: 100%;
+  z-index: -1;
+  opacity: 0.89;
+}
+#about-us{
+  display: flex;
+  flex-direction: column;
+  padding: 3px 200px;
+  height: 400px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  text-align: center;
+}
+/* contact section */
+
+#contact {
+  position: relative;
+
+}
+#contact::before{
+  content:"";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  z-index : -1;
+  opacity: 0.7;
+  background : url("c1.jpg") no-repeat center center/cover;
+}
+
+footer{
+  background-color: black;
+  text-align: center;
+  color: white;
+  padding: 10px;
+}
+#contact-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 34px;
+}
+#contact-box input,
+#contact-box textarea{
+  width: 100%;
+  padding: 0.5rem;
+   border-radius: 9px;
+  font-size: 1.1rem;}
+#contact-box form{
+  width: 40%;
+
+}
+#contact-box label{
+  font-size: 1.3rem;
+
+}
+
+
